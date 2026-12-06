@@ -1,0 +1,8 @@
+{
+  "name": "Mercado Cinca | Supermarket in Fraga",
+  "description": "Supermercado de barrio en Avenida Aragón 12, Fraga (Huesca). Abierto de 08:00 a 22:00, los 7 días de la semana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
